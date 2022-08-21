@@ -13,7 +13,7 @@ const { DataStoreService, OpenCloud } = require('rbxcloud');
 const { DataStoreSetOptions, DataStoreIncrementOptions } = DataStoreService
 OpenCloud.Configure({
     DataStoreService: process.env.Cloud_DataStoreService, // Unless set DataStoreService.RegisterAPIKey('API-KEY'), all DataStoreService calls will use this key by default
-    UniverseID: 3264572693 //UniverseId
+    UniverseId: 3264572693 //UniverseId
 });
 
 // Currently, the only thing DataStoreService has is `GetDataStore` and `Objects`. Objects should be returned by your intellisense.
